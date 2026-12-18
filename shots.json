@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover-duel.jpg", "query": "?shot=duel&seed=7" },
+  { "name": "2-title-campaign.jpg", "query": "?shot=title&seed=7" },
+  { "name": "3-draft-boons.jpg", "query": "?shot=draft&seed=7" },
+  { "name": "4-endings.jpg", "query": "?shot=endings&seed=7" }
+]
